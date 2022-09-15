@@ -1,4 +1,4 @@
-# Comandos
+# Listado de Comandos
 | Comando | Descripción |
 | -- | -- |
 | ✔ TITLE | Fija el título de la ventana en la ventana del símbolo del sistema. |
@@ -16,7 +16,7 @@
 
 ---
 
-TITLE
+## TITLE
 ~~~
 Fija el título de la ventana en la ventana del símbolo del sistema.
 
@@ -25,7 +25,7 @@ TITLE [cadena]
     cadena: Especifica el título de la ventana del símbolo del sistema.
 ~~~
 
-HELP
+## HELP
 ~~~
 Proporciona información de ayuda para los comandos de Windows.
 
@@ -33,14 +33,14 @@ HELP [comando]
     comando: Muestra información de ayuda del comando especificado.
 ~~~
 
-CLS
+## CLS
 ~~~
 Borra la pantalla.
 
 CLS
 ~~~
 
-DIR
+## DIR
 
 ~~~
 Muestra la lista de subdirectorios y archivos de un directorio.
@@ -86,7 +86,7 @@ Para invalidar los modificadores prestablecidos, se debe agregar un prefijo a ca
 
 ~~~
 
-ECHO
+## ECHO
 
 ~~~
 Muestra mensajes o activa y desactiva el eco del comando.
@@ -96,14 +96,14 @@ Muestra mensajes o activa y desactiva el eco del comando.
 Escribe ECHO sin parametros para mostrar la configuración actual del eco.
 ~~~
 
-PAUSE
+## PAUSE
 
 ~~~
 Suspende el proceso de un programa por lotes y muestra el mensaje
     Presione una tecla para continuar. . . 
 ~~~
 
-START
+## START
 
 ~~~
 Inicia una ventana separada para ejecutar un programa o comando especificado.
@@ -216,7 +216,7 @@ de un directorio. Si es así, el comando START inicia el explorador en esa
 ruta. Si se hace desde la línea de comandos, es equivalente a hacer CD /Den esa ruta.
 ~~~
 
-REM
+## REM
 
 ~~~
 Registra los comentarios en un archivo por lotes o en CONFIG.SYS.
@@ -224,7 +224,7 @@ Registra los comentarios en un archivo por lotes o en CONFIG.SYS.
 REM [comentario]
 ~~~
 
-DATE
+## DATE
 
 ~~~
 Muestra o establece la fecha.
@@ -239,7 +239,7 @@ el parametro /T, que indica al comando mostrar tan solo la fecha actual
 sin pedir una nueva fecha.
 ~~~
 
-TIME
+## TIME
 
 ~~~
 Muestra o establece la hora del sistema.
@@ -253,7 +253,7 @@ el parámetro /T que indica al comando mostrar tan solo la
 hora actual, sin pedir una nueva hora.
 ~~~
 
-COLOR
+## COLOR
 
 ~~~
 Configura los colores predeterminados de primer y segundo plano de la consola.
@@ -284,7 +284,7 @@ plano.
 Ejemplo: "COLOR fc" crea rojo claro sobre blanco brillante
 ~~~
 
-MODE
+## MODE
 
 ~~~
 Configura los dispositivos de sistema.
@@ -302,7 +302,7 @@ Modo de pantalla:              MODE CON[:] [COLS=c] [LINES=n]
 Velocidad del teclado:         MODE CON[:] [RATE=r DELAY=d]
 ~~~
 
-EXIT
+## EXIT
 
 ~~~
 Abandona el programa CMD.EXE (intérprete de comandos) o el script
