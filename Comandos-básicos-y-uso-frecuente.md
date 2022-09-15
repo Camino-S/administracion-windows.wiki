@@ -9,9 +9,10 @@
 | ✔ PAUSE | Suspende el proceso de un programa por lotes y muestra el mensaje: Presione una tecla paracontinuar... |
 | ✔ START | Inicia una ventana separada para ejecutar un programa o comando especificado. |
 | ✔ REM | Registra los comentarios en un archivo por lotes o en CONFIG.SYS. |
-| ✔ DATE | Muestra o establece la fecha.✔ TIMEMuestra o establece la hora del sistema. |
+| ✔ DATE | Muestra o establece la fecha. |
+| ✔ TIME | Muestra o establece la hora del sistema. |
 | ✔ COLOR | Configura los colores predeterminados de primer y segundo plano de la consola. |
-✔ MODE | Configura los dispositivos de sistema. |
+| ✔ MODE | Configura los dispositivos de sistema. |
 ✔ EXIT | Abandona el programa CMD.EXE (intérprete de comandos) o el script por lotes actual. |
 
 ---
