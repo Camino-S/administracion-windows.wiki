@@ -1,1 +1,1 @@
-1. [PING](https://github.com/Camino-S/Python/wiki/003-Entornos-virtuales)
+1. [PING](https://github.com/Camino-S/administracion-windows/wiki/00x_1Ping)
