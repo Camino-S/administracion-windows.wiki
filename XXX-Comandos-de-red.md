@@ -1,4 +1,4 @@
-#Ping
+# Ping
 
 Ejecutar como administrador
 
