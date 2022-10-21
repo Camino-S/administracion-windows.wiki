@@ -11,6 +11,6 @@
 # Estructura
 La estructura HTML de una página web se compone de:
 
-las etiquetas <html>, que indica el comienzo de la página; 
+`las etiquetas <html>, que indica el comienzo de la página; `
 
-<head>, que contiene información más descriptiva sobre el sitio; ``y <body>, que conforma todos los elementos visibles de la página. 
+`<head>, que contiene información más descriptiva sobre el sitio;` y `<body>, que conforma todos los elementos visibles de la página.` 
